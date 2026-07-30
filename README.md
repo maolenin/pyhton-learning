@@ -1,0 +1,151 @@
+# Python Learning 
+IBM - Coursera
+
+## Data Structure
+### Creating a Dictionary
+```python
+dict_name = {} #Creates an empty dictionary
+person = { "name": "John",  "age": 30, "city": "New York"}
+```
+
+### Accessing Values
+
+```python
+Value = dict_name["key_name"]
+```
+
+### Add or modify
+```python
+dict_name[key] = value
+```
+
+### del
+```python
+del dict_name[key]
+```
+
+### Key existence
+```python
+if "name" in person:
+    print("Name exists in the dictionary.")
+```
+
+### Keys()
+
+```python
+keys_list = list(dict_name.keys())
+```
+
+### Values()
+
+```python
+values_list = list(dict_name.values())
+```
+
+### Items()
+
+```python
+items_list = list(dict_name.items())
+```
+
+### Sets
+
+```python
+set_name.add(element)
+```
+
+### Defining Sets
+
+```python
+empty_set = set() #Creating an Empty Set
+fruits = {"apple", "banana", "orange"}
+colors = ("orange", "red", "green")
+```
+
+### in
+```python
+element in set_name
+```
+
+### issubset()
+
+```python
+is_subset = set1.issubset(set2)
+```
+
+### issuperset()
+
+```python
+is_superset = set1.issuperset(set2)
+```
+
+### remove()
+
+```python
+set_name.remove(element)
+```
+
+### Set Operations
+
+```python
+union_set = set1.union(set2)
+intersection_set = set1.intersection(set2)
+difference_set = set1.difference(set2)
+sym_diff_set = set1.symmetric_difference(set2)
+```
+
+##  Programmin Fundamentals
+
+### Operator
+```python
+a == b # Equality
+a != b # Inequality
+a >= b # Greater than and less than
+```
+
+### Branching
+
+#### The IF statement
+```python
+age = 20
+if age >= 21:
+    print("You can enter the bar.")
+else:
+    print("Sorry, you cannot enter.")
+```
+
+#### The ELIF Statement
+```python
+if age >= 21:
+    print("You can enter the bar.")
+elif age >= 18:
+    print("You can watch a movie.")
+else:
+    print("Sorry, you cannot do either.")
+```
+
+### Logical operators
+
+#### The NOT operator
+```python
+is_do_not_disturb = True
+if not is_do_not_disturb:
+    send_notification("New message received")
+```
+
+#### The AND operator
+```python
+has_valid_id_card = True
+has_matching_fingerprint = True
+if has_valid_id_card and has_matching_fingerprint:
+    open_high_security_door()
+```
+
+#### The OR operator
+```python
+friend1_likes_comedy = True
+friend2_likes_action = False
+friend3_likes_drama = False
+if friend1_likes_comedy or friend2_likes_action or friend3_likes_drama:
+    choose a movie()
+```
