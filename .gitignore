@@ -1,0 +1,14 @@
+cat > .gitignore <<'EOF'
+# Virtual environment
+jupyter_env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+EOF
