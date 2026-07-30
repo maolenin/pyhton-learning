@@ -1,5 +1,64 @@
-# Python Learning 
+# Python for Data Science, AI & Development 
 IBM - Coursera
+
+## Table of Contents
+
+
+## Python Basics
+```python
+# This is a comment
+
+# Concatenation
+result = "Hello" + " John"
+
+# Indexing
+my_string="Hello"
+char = my_string[0]
+
+# Length
+my_string="Hello"
+length = len(my_string)
+
+# Converts string to lowercase.
+uppercase_text = my_string.lower()
+
+# Prints the message or variable
+print("Hello, world")
+print(a+b)
+
+# Operators
+x = 9 y = 4 
+
+result_add= x + y # Addition
+result_sub= x - y # Subtraction
+result_mul= x * y # Multiplication
+result_div= x / y # Division
+result_fdiv= x // y # Floor Division
+result_mod= x % y # 
+
+# Replaces substrings.
+my_string="Hello"
+new_text = my_string.replace("Hello", "Hi") 
+
+# Slicing: Extracts a portion of the string.
+my_string="Hello" substring = my_string[0:5]
+
+# Splits string into a list based on a delimiter.
+my_string="Hello"
+split_text = my_string.split(",")
+
+# Removes leading/trailing whitespace.
+my_string="Hello"
+trimmed = my_string.strip()
+
+# Converts string to uppercase.
+my_string="Hello"
+uppercase_text = my_string.upper()    
+
+# Assigns a value to a variable.
+name="John" # assigning John to variable name
+x = 5 # assigning 5 to variable x      
+```
 
 ## Data Structure
 ### Creating a Dictionary
