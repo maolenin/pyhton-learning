@@ -338,6 +338,85 @@ finally:
 count = 0 
 while count < 5:
     print(count)
-    count += 1
+    count += 81
+```
+
+## Working with Data
+```python
+# 1. open function
+file = open('file.txt', 'r')
+
+# 2. Using 'with' statement
+# Open the file using 'with' in read ('r') mode
+with open('file.txt', 'r') as file:
+    # further code
+# opening a file
+file = open('file.txt', 'r')
+# Reading line by line
+line1 = file.readline()  # Reads the first line
+line2 = file.readline()  # Reads the second line
+# Using the lines
+print(line1)  # Print the first line
+if 'important' in line2:
+    print('This line is important!')
+# Looping through lines
+while True:
+    line = file.readline()
+    if not line:
+        break  # Stop when there are no more lines to read
+    print(line)
+# Closing the book
+file.close()
+
+# Reading specific characters
+# Open the File
+file = open('file.txt', 'r')
+# Navigate to the intended position (Optional)
+file.seek(10)  # Move to the 11th byte (0-based index)
+# Read specific characters
+characters = file.read(5)  # Read the next 5 characters
+# Use the read characters
+print(characters)
+# Close the file
+file.close()
+```
+
+# Writing Files with Open
+
+```python
+# Writing to a file
+# Create a new file Example2.txt for writing
+with open('Example2.txt', 'w') as file1:
+    file1.write("This is line A\n")
+    file1.write("This is line B\n")
+    # file1 is automatically closed when the 'with' block exits
+
+# Writing multiple lines to a file using a list and loop
+# List of lines to write to the file
+Lines = ["This is line 1", "This is line 2", "This is line 3"]
+# Create a new file Example3.txt for writing
+with open('Example3.txt', 'w') as file2:
+    for line in Lines:
+        file2.write(line + "\n")
+    # file2 is automatically closed when the 'with' block exits
+
+# Appending data to an existing file
+# Data to append to the existing file
+new_data = "This is line C"
+# Open an existing file Example2.txt for appending
+with open('Example2.txt', 'a') as file1:
+    file1.write(new_data + "\n")
+    # file1 is automatically closed when the 'with' block exits
+
+# Copying contents from one file to another
+# Open the source file for reading
+with open('source.txt', 'r') as source_file:
+    # Open the destination file for writing
+    with open('destination.txt', 'w') as destination_file:
+        # Read lines from the source file and copy them to the destination file
+        for line in source_file:
+            destination_file.write(line)
+    # Destination file is automatically closed when the 'with' block exits
+# Source file is automatically closed when the 'with' block exit
 ```
 
