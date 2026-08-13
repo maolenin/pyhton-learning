@@ -497,3 +497,167 @@ groupby(): Group data based on specific columns for aggregation.
 fillna(), drop(), rename(): Handle missing values, drop columns, or rename columns.
 apply(): Apply a function to each element, row, or column of the DataFrame.
 [Pandas official website](https://pandas.pydata.org/docs/)
+
+## Working with Data in Python
+
+### Reading and writing files
+```python
+# File opening modes
+# Examples: 
+with open("data.txt", "r") as file: content = file.read() 
+print(content) 
+with open("output.txt", "w") as file: file.write("Hello, world!") 
+with open("log.txt", "a") as file: file.write("Log entry: Something happened.") 
+with open("data.txt", "r+") as file: content = file.read() file.write("Updated content: " + content)
+
+# File reading methods
+file.readlines() # reads all lines as a list
+readline() # reads the next line as a string
+file.read() # reads the entire file content as a string
+
+with open("data.txt", "r") as file:
+    lines = file.readlines()
+    next_line = file.readline()
+    content = file.read()
+
+# File writing methods
+file.write(content) # writes a string to the file
+file.writelines(lines) # writes a list of strings to the file
+
+lines = ["Hello\n", "World\n"]
+with open("output.txt", "w") as file:
+    file.writelines(lines)
+
+# Iterating over lines
+for line in file: # Code to process each line
+
+with open("data.txt", "r") as file:
+for line in file: print(line)
+
+# open() and close()
+file = open(filename, mode) # Code that uses the file
+file.close()
+
+file = open("data.txt", "r")
+content = file.read()
+file.close()
+
+# with open()
+with open(filename, mode) as file: # Code that uses the file
+
+with open("data.txt", "r") as file:
+content = file.read()
+```
+
+### Pandas
+
+```python
+# .read_csv()
+dataframe_name = pd.read_csv("filename.csv") Example: df = pd.read_csv("data.csv")
+
+# .read_excel()
+dataframe_name = pd.read_excel("filename.xlsx")
+
+df = pd.read_excel("data.xlsx")
+
+# .to_csv()
+dataframe_name.to_csv("output.csv", index=False)
+
+df.to_csv("output.csv", index=False)
+
+# Access Columns
+dataframe_name["column_name"] # Accesses single column
+dataframe_name[["column1", "column2"]] # Accesses multiple columns
+
+df["age"]
+df[["name", "age"]]
+
+# describe()
+dataframe_name.describe()
+
+df.describe()
+
+# drop()
+dataframe_name.drop(["column1", "column2"], axis=1, inplace=True)
+dataframe_name.drop(index=[row1, row2], axis=0, inplace=True)
+
+df.drop(["age", "salary"], axis=1, inplace=True) # Will drop columns
+df.drop(index=[5, 10], axis=0, inplace=True) # Will drop rows
+
+# dropna()
+dataframe_name.dropna(axis=0, inplace=True)
+
+df.dropna(axis=0, inplace=True)
+
+# duplicated()
+dataframe_name.duplicated()
+
+duplicate_rows = df[df.duplicated()]
+
+# Filter Rows
+filtered_df = dataframe_name[(Conditional_statements)]
+
+filtered_df = df[(df["age"] > 30) & (df["salary"] < 50000)
+
+# groupby()
+grouped = dataframe_name.groupby(by, axis=0, level=None, as_index=True,
+sort=True, group_keys=True, squeeze=False, observed=False, dropna=True)
+
+grouped = df.groupby(["category", "region"]).agg({"sales": "sum"})
+
+# head()
+dataframe_name.head(n)
+
+df.head(5)
+
+# Import pandas
+import pandas as pd
+
+import pandas as pd
+
+# info()
+dataframe_name.info()
+
+df.info()
+
+# merge()
+merged_df = pd.merge(df1, df2, on=["column1", "column2"])
+
+merged_df = pd.merge(sales, products, on=["product_id", "category_id"])
+
+# print DataFrame
+print(df) # or just type df
+
+print(df)
+df
+
+# replace()
+dataframe_name["column_name"].replace(old_value, new_value, inplace=True)
+
+df["status"].replace("In Progress", "Active", inplace=True)
+
+# tail()
+dataframe_name.tail(n)
+
+df.tail(5) 
+```
+
+## NumPy
+```pyhton
+# Importing NumPy
+import numpy as np
+
+# np.array()
+array_1d = np.array([list1 values]) # 1D Array
+array_2d = np.array([[list1 values], [list2 values]]) # 2D Array
+
+array_1d = np.array([1, 2, 3]) # 1D Array
+array_2d = np.array([[1, 2], [3, 4]]) # 2D Array
+
+# Attributes
+np.mean(array)
+np.sum(array)
+np.min(array
+np.max(array)
+np.dot(array_1, array_2)
+```
